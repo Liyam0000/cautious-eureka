@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="arnisgps"
+version="1.11.1"
+displayName="Arnis GPS"
+displayTest="IGNORE_SERVER_VERSION"
+logoFile="arnisgps_icon.png"
+description='''
+GPS client-side pour les cartes générées par Arnis : position en temps réel sur une carte satellite ou plan interactive, avec itinéraire et guidage.
+'''
+
+[[dependencies.arnisgps]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.arnisgps]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"

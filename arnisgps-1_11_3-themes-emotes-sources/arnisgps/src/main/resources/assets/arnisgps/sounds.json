@@ -1,0 +1,306 @@
+{
+  "radio.sommet_du_chaos": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/sommet_du_chaos",
+        "stream": true
+      }
+    ]
+  },
+  "radio.hey_its_me_verity": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/hey_its_me_verity",
+        "stream": true
+      }
+    ]
+  },
+  "radio.get_a_job": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/get_a_job",
+        "stream": true
+      }
+    ]
+  },
+  "radio.sybau": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/sybau",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_01": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_01",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_02": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_02",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_03": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_03",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_04": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_04",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_05": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_05",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_06": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_06",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_07": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_07",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_08": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_08",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_09": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_09",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_10": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_10",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_11": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_11",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_12": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_12",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_13": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_13",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_14": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_14",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_15": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_15",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_16": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_16",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_17": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_17",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_18": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_18",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_19": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_19",
+        "stream": true
+      }
+    ]
+  },
+  "radio.perso_20": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/perso_20",
+        "stream": true
+      }
+    ]
+  },
+  "radio.nokia_3310": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/nokia_3310",
+        "stream": true
+      }
+    ]
+  },
+  "radio.brainrot_gigachads_drill": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/brainrot_gigachads_drill",
+        "stream": true
+      }
+    ]
+  },
+  "radio.never_gonna_give_you_up": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/never_gonna_give_you_up",
+        "stream": true
+      }
+    ]
+  },
+  "radio.axel_f": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/axel_f",
+        "stream": true
+      }
+    ]
+  },
+  "radio.the_troll_song": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/the_troll_song",
+        "stream": true
+      }
+    ]
+  },
+  "radio.outro_2026": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/outro_2026",
+        "stream": true
+      }
+    ]
+  },
+  "radio.ben_la_pen": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/ben_la_pen",
+        "stream": true
+      }
+    ]
+  },
+  "radio.brainrotz_troll_song": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/brainrotz_troll_song",
+        "stream": true
+      }
+    ]
+  },
+  "radio.party_troll_song": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/party_troll_song",
+        "stream": true
+      }
+    ]
+  },
+  "radio.fex_subways_of_your_mind": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/fex_subways_of_your_mind",
+        "stream": true
+      }
+    ]
+  },
+  "radio.modjo_lady": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/modjo_lady",
+        "stream": true
+      }
+    ]
+  },
+  "radio.lmfao_party_rock_anthem": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/lmfao_party_rock_anthem",
+        "stream": true
+      }
+    ]
+  },
+  "radio.daft_punk_one_more_time": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/daft_punk_one_more_time",
+        "stream": true
+      }
+    ]
+  },
+  "radio.pitbull_give_me_everything": {
+    "sounds": [
+      {
+        "name": "arnisgps:radio/pitbull_give_me_everything",
+        "stream": true
+      }
+    ]
+  }
+}
